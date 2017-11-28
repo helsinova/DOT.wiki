@@ -1,3 +1,4 @@
-Page created using Gitit.
+# Quirks
 
-Placed properly in a sub-directory as it's supposed to.
+* [Wiki quirks](wiki)
+* [Git quirks](git)
